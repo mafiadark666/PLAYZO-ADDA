@@ -1,0 +1,21 @@
+{
+  "versionCode": 20,
+  "versionName": "2.0.0",
+  "forceUpdate": true,
+  "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-User.apk",
+  "notes": "PLAYZO ADDA v2.0.0: 24K Royal Gold esports arena, Firebase email verification & Google Sign-In, verified-only login protection, and mandatory GitHub auto-update.",
+  "user": {
+    "versionCode": 20,
+    "versionName": "2.0.0",
+    "forceUpdate": true,
+    "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-User.apk",
+    "notes": "PLAYZO ADDA v2.0.0: 24K Royal Gold esports arena, Firebase email verification & Google Sign-In, verified-only login protection, and mandatory GitHub auto-update."
+  },
+  "admin": {
+    "versionCode": 20,
+    "versionName": "2.0.0",
+    "forceUpdate": true,
+    "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-Admin.apk",
+    "notes": "PLAYZO ADDA Admin Control Room v2.0.0: Dedicated Gold-Black Admin branding, mobile menu fix, hardened Firebase RTDB rules, and mandatory GitHub auto-update."
+  }
+}
