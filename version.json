@@ -1,15 +1,15 @@
 {
-  "versionCode": 20,
-  "versionName": "2.0.0",
+  "versionCode": 21,
+  "versionName": "2.1.0",
   "forceUpdate": true,
   "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-User.apk",
-  "notes": "PLAYZO ADDA v2.0.0: 24K Royal Gold esports arena, Firebase email verification & Google Sign-In, verified-only login protection, and mandatory GitHub auto-update.",
+  "notes": "PLAYZO ADDA v2.1.0: 10 preset avatars, game ID verification with XP and level-up bonus coins, daily game XP, working Refer & Earn, rewards/spin/missions/store offline fallback, Google Sign-In SHA-1 help, and a clearer Add Money message.",
   "user": {
-    "versionCode": 20,
-    "versionName": "2.0.0",
+    "versionCode": 21,
+    "versionName": "2.1.0",
     "forceUpdate": true,
     "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-User.apk",
-    "notes": "PLAYZO ADDA v2.0.0: 24K Royal Gold esports arena, Firebase email verification & Google Sign-In, verified-only login protection, and mandatory GitHub auto-update."
+    "notes": "PLAYZO ADDA v2.1.0: 10 preset avatars, game ID verification with XP and level-up bonus coins, daily game XP, working Refer & Earn, rewards/spin/missions/store offline fallback, Google Sign-In SHA-1 help, and a clearer Add Money message."
   },
   "admin": {
     "versionCode": 20,
