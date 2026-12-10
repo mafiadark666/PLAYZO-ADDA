@@ -1,21 +1,21 @@
 {
-  "versionCode": 21,
-  "versionName": "2.1.0",
-  "forceUpdate": true,
+  "versionCode": 22,
+  "versionName": "2.1.1",
+  "forceUpdate": false,
   "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-User.apk",
-  "notes": "PLAYZO ADDA v2.1.0: 10 preset avatars, game ID verification with XP and level-up bonus coins, daily game XP, working Refer & Earn, rewards/spin/missions/store offline fallback, Google Sign-In SHA-1 help, and a clearer Add Money message.",
+  "notes": "PLAYZO ADDA v2.1.1: live FamGateway UPI deposits with QR, working UPI withdrawals reviewed by admin, update popup removed, avatar URL field removed, and a smarter admin panel with gateway controls.",
   "user": {
-    "versionCode": 21,
-    "versionName": "2.1.0",
-    "forceUpdate": true,
+    "versionCode": 22,
+    "versionName": "2.1.1",
+    "forceUpdate": false,
     "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-User.apk",
-    "notes": "PLAYZO ADDA v2.1.0: 10 preset avatars, game ID verification with XP and level-up bonus coins, daily game XP, working Refer & Earn, rewards/spin/missions/store offline fallback, Google Sign-In SHA-1 help, and a clearer Add Money message."
+    "notes": "PLAYZO ADDA v2.1.1: live FamGateway UPI deposits with QR, working UPI withdrawals reviewed by admin, update popup removed, avatar URL field removed, and a smarter admin panel with gateway controls."
   },
   "admin": {
-    "versionCode": 20,
-    "versionName": "2.0.0",
-    "forceUpdate": true,
+    "versionCode": 21,
+    "versionName": "2.1.1",
+    "forceUpdate": false,
     "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-Admin.apk",
-    "notes": "PLAYZO ADDA Admin Control Room v2.0.0: Dedicated Gold-Black Admin branding, mobile menu fix, hardened Firebase RTDB rules, and mandatory GitHub auto-update."
+    "notes": "PLAYZO ADDA Admin Control Room v2.1.1: payment gateway settings (FamGateway key, UPI, limits), live gateway order verification, and polished professional UI."
   }
 }
