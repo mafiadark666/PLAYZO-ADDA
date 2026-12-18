@@ -1,21 +1,21 @@
 {
-  "versionCode": 23,
-  "versionName": "2.2.0",
+  "versionCode": 24,
+  "versionName": "2.2.1",
   "forceUpdate": false,
   "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-User.apk",
-  "notes": "PLAYZO ADDA v2.2.0: 24K Gold Spin Wheel with prize labels, complete live Firebase sync across Tournaments, Matches, Room ID/Pass, Results, Leaderboard, Rewards Store, Squads & Support, smooth animated transitions, and auto-updater.",
+  "notes": "PLAYZO ADDA v2.2.1: Fixed 2x reward coin display in Wallet, full Edit Profile sync to Firebase, Spin Wheel & live RTDB modules.",
   "user": {
-    "versionCode": 23,
-    "versionName": "2.2.0",
+    "versionCode": 24,
+    "versionName": "2.2.1",
     "forceUpdate": false,
     "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-User.apk",
-    "notes": "PLAYZO ADDA v2.2.0: 24K Gold Spin Wheel with prize labels, complete live Firebase sync across Tournaments, Matches, Room ID/Pass, Results, Leaderboard, Rewards Store, Squads & Support, smooth animated transitions, and auto-updater."
+    "notes": "PLAYZO ADDA v2.2.1: Fixed 2x reward coin display in Wallet, full Edit Profile sync to Firebase, Spin Wheel & live RTDB modules."
   },
   "admin": {
-    "versionCode": 23,
-    "versionName": "2.2.0",
+    "versionCode": 24,
+    "versionName": "2.2.1",
     "forceUpdate": false,
     "apkUrl": "https://github.com/mafiadark666/PLAYZO-ADDA/releases/latest/download/PLAYZO-ADDA-Admin.apk",
-    "notes": "PLAYZO ADDA Admin Control Room v2.2.0: 1-Tap Arena Catalog Initializer, automatic prize-to-leaderboard sync, hardened database rules, and live WebView updates."
+    "notes": "PLAYZO ADDA Admin Control Room v2.2.1: Updated RTDB user/stats security rules alignment, 1-Tap Catalog Initializer & Prize Leaderboard sync."
   }
 }
